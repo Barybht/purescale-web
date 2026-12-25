@@ -1,0 +1,28 @@
+# Dependencies & build output
+node_modules/
+dist/
+build/
+
+# Generated ONNX Runtime WASM artifacts
+public/ort/
+
+# Neural model weights (cached locally in browser IndexedDB; keep bundled fallbacks)
+*.onnx
+!public/models/*.onnx
+*.download
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs & OS metadata
+*.log
+*.prof
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# AI Studio metadata & temporary assets
+.aistudio/
+public/assets/aistudio/
